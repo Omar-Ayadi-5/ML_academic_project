@@ -1,0 +1,44 @@
+# Local Python environments and tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Only the three reference CSVs belong in the repository
+*.csv
+!data/gesture_features_model.csv
+!data/raw_measurements_800_sessions.csv
+!data/raw_measurements_20261219_192031.csv
+/data/recordings/
+/resultats_v2/
+/processed/
+/outputs/
+*.joblib
+*.pkl
+*.pickle
+*.log
+*.zip
+*.mp4
+*.mkv
+*.bin
+*.elf
+*.hex

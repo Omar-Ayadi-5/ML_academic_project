@@ -1,0 +1,14 @@
+# Scientific environment used for the reference results (Python 3.12 / 3.13).
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+scikit-learn==1.8.0
+joblib==1.5.3
+
+# Notebook interface and kernel
+jupyterlab>=4.2,<5
+ipykernel>=6.29,<8
+nbconvert>=7.16,<8
+
+# Only needed for USB acquisition and live prediction
+pyserial==3.5

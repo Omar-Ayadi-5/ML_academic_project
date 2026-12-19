@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Preserve the source CSVs byte for byte, including Windows line endings.
+data/*.csv -text
+*.jpg binary
+*.png binary
