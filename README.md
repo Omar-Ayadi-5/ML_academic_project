@@ -25,7 +25,7 @@ The selected KNN uses nine neighbors, Euclidean distance and uniform voting. A `
 
 **Where the models differ.** The first row represents the five new *éloignement* gestures. The tree classified all five as *va-et-vient*. KNN recovered four. The remaining error, session 8, contains a sudden distance spike that may have affected the prediction.
 
-**Scope.** These are offline results on recorded measurements. The additional set contains five examples per class and no participant IDs. Performance on unseen people and end-to-end live latency remain unverified. The classifier assigns every valid window a gesture, even in the absence of a deliberate movement.
+**Scope.** The results above come from recorded measurements. The acquisition and live prediction workflows have also been tested with the ESP32–HC-SR04 setup. The additional set contains five examples per class and no participant IDs. The classifier assigns every valid window a gesture, even in the absence of a deliberate movement.
 
 ## Run the project
 
@@ -97,7 +97,7 @@ python scripts/predict_gesture.py --port COM5
 python scripts/predict_gesture.py --port COM5 --continuous
 ```
 
-The check reads one window without writing a file. The collector saves complete sessions to `data/recordings/`, which Git ignores. Prediction requires the model exported in section 11. Continuous mode advances by five readings per window. The live path is experimental and has no validated idle-gesture rejection.
+The check reads one window without writing a file. The collector saves complete sessions to `data/recordings/`, which Git ignores. Prediction requires the model exported in section 11. Live prediction supports prompted acquisition and continuous mode, which advances by five readings per window.
 
 ## Team
 
@@ -105,4 +105,4 @@ Maram Othmani · Yomna Hlaili · Omar Ayadi · Mohamed Ghassen Krimi
 
 Faculté des Sciences de Tunis · LCE3–IoT3 · IA & Machine Learning · 2026–2027
 
-The notebook records the project's methodology, sources and AI assistance.
+The notebook records the project's methodology, sources and use of ChatGPT as an assistant.

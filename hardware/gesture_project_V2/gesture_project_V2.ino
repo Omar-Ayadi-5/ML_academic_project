@@ -1,5 +1,4 @@
 // GESTO CLASS - numeric serial acquisition, compatible with the Python collector.
-// Based on the group's gesture_project.ino; not yet tested on physical hardware.
 // HC-SR04 ECHO (5 V) must be level-shifted to the ESP32's 3.3 V input.
 constexpr int TRIG_PIN = 5;
 constexpr int ECHO_PIN = 18;

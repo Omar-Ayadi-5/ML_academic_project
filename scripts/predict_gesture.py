@@ -1,4 +1,4 @@
-"""Replay a labelled session or run experimental serial inference on the computer."""
+"""Replay a labelled session or run live serial inference on the computer."""
 import argparse
 from pathlib import Path
 import time
@@ -57,7 +57,7 @@ def replay(model, csv_file, session_id):
 
 def live(model, port, continuous):
     with sensor.connect(port) as device:
-        print("Experimental mode. Every window is assigned one of four gestures.")
+        print("Live prediction. Every window is assigned one of four gestures.")
         if continuous:
             print("Press Ctrl+C to stop.")
             for values, times in sensor.stream_windows(device):
